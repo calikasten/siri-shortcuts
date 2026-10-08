@@ -27,7 +27,7 @@ Logs 16oz of water intake to Apple Health and displays how many ounces consumed 
 Suggests potential meals to make based on in stock ingredients from Airtable database of ingredients and recipes.
 
 [Weekly Meal Planning](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Weekly%20Meal%20Planning.shortcut) <br>
-Get evening calendar events for the next week and determine how many meals will need to be cooked at home with potential suggestions on what to make based on a list of options stored in [Data Jar](https://datajar.app/)
+Get evening calendar events for the next week and determine how many meals will need to be cooked at home with potential suggestions on what to make based on a list of options stored in [Data Jar](https://datajar.app/).
 
 ### Finance
 [Cash vs. Points](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Cash%20vs.%20Points.shortcut) <br>
