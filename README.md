@@ -79,7 +79,7 @@ Retrieves travel time between current location and destination of next calendar 
 Asks what new time zone you're in and then sets weekday alarm schedule adjusted for the selected time zone.
 
 [Severe Weather Alert](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Severe%20Weather%20Alert.shortcut) <br>
-Surfaces National Weather Service weather alerts for given region. Original author [Stephen Robles](https://beard.fm/).
+Surfaces National Weather Service weather alerts for given region. Original author [Stephen Robles](https://github.com/stephenrobles).
 
 [Time to Leave](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Time%20To%20Leave.shortcut) <br>
 Identifies the first event at a new location and recommends what time to leave based on the travel time.
@@ -104,7 +104,7 @@ Uses AI to review today's calendar event, note which meetings have external atte
 Receives a file, image, or PDF as an input to the shortcut and overlays the 🚫 emoji via Base64 encoding.
 
 [Summarize Anything](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Summarize%20Anything.shortcut) <br>
-Uses AI to summarize the input from a selected file or clipboard content into a thesis and key bullet points that are displayed in Quick Look. Original author [Stephen Robles](https://beard.fm/).
+Uses AI to summarize the input from a selected file or clipboard content into a thesis and key bullet points that are displayed in Quick Look. Original author [Stephen Robles](https://github.com/stephenrobles).
 
 [Update To-Do List](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Update%20To-Do%20List.shortcut) <br>
 Allows for text on each input line to be added as individual list items in the Reminders app with varying due date timings corresponding to time of day when to-do list item was added.
@@ -123,7 +123,7 @@ Quickly convert between millimeters and inches and vice versa.
 Saves a copy of all current shortcuts to iCloud drive (utilizing .shortcut extension).
 
 [Current App Settings](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Current%20App%20Settings.shortcut) <br>
-Opens the settings for the currently open app. Original author [Stephen Robles](https://beard.fm/).
+Opens the settings for the currently open app. Original author [Stephen Robles](https://github.com/stephenrobles).
 
 [Eject Water](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Eject%20Water.shortcut) <br>
 Uses a low frequency sound to eject any water from the iPhone's speakers. Original author [u/Josh6780](https://www.reddit.com/r/shortcuts/comments/9s6bng/eject_water_from_your_device_like_an_apple_watch/).
@@ -135,7 +135,7 @@ Asks for a URL input to create a QR code for and copies the QR code to the clipb
 Get icon image file for a selected application.
 
 [Model Comparison](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Model%20Comparison.shortcut) <br>
-Asks for an input to use as a prompt and compare responses between the on device model, the private cloud model, and ChatGPT (4o). Original author [Stephen Robles](https://beard.fm/).
+Asks for an input to use as a prompt and compare responses between the on device model, the private cloud model, and ChatGPT (4o). Original author [Stephen Robles](https://github.com/stephenrobles).
 
 [Network Tools](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Network%20Tools.shortcut) <br>
 Converts Wi-Fi network name and password into a QR code, retrieves and displays IP info, can initiate a network speed test utilizing fast.com, and send a test ping. Original author [theodorjs](https://shortcutsgallery.com/shortcuts/network-tool/).
