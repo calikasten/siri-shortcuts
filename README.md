@@ -94,7 +94,7 @@ Pull general information about a given App Store app.
 [Character Count](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Character%20Count.shortcut) <br>
 Count the number of characters for the text in the clipboard or in the provided input.
 
-[Summarize Podcast]() <br>
+[Summarize Podcast](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Summarize%20Podcast.shortcut) <br>
 Uses AI to summarize the main themes, discussion points, and key takeaways of a podcast based on the provided Apple Podcasts URL.
 
 [Meeting Attendee Research](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Meeting%20Attendee%20Research.shortcut) <br>
