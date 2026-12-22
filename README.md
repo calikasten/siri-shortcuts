@@ -1,5 +1,5 @@
 # Siri Shortcuts
-Siri Shortcuts for iOS, iPadOS, and macOS. Last Updated 05/12/2026.
+Siri Shortcuts for iOS, iPadOS, and macOS. Last Updated 12/21/2026.
 
 ## Automations
 [Action Button Menu](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Action%20Button%20Menu.shortcut) <br>
@@ -94,8 +94,8 @@ Pull general information about a given App Store app.
 [Character Count](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Character%20Count.shortcut) <br>
 Count the number of characters for the text in the clipboard or in the provided input.
 
-[Detailed Podcast Summary](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Detailed%20Podcast%20Summary.shortcut) <br>
-Uses AI to summarize a podcast based on the podcast link/URL to provide and overview, key themes/insights/discussion points, and actionable takeaways.
+[Summarize Podcast]() <br>
+Uses AI to summarize the main themes, discussion points, and key takeaways of a podcast based on the provided Apple Podcasts URL.
 
 [Meeting Attendee Research](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Meeting%20Attendee%20Research.shortcut) <br>
 Uses AI to review today's calendar event, note which meetings have external attendees and research those individuals to create pre-meeting research.
