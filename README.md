@@ -1,5 +1,5 @@
 # Siri Shortcuts
-Siri Shortcuts for iOS, iPadOS, and macOS. Last Updated 12/21/2026.
+Siri Shortcuts for iOS, iPadOS, and macOS. Last Updated 12/22/2026.
 
 ## Automations
 [Action Button Menu](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Action%20Button%20Menu.shortcut) <br>
@@ -13,6 +13,9 @@ A morning brief that reads out general info for the day including a sports recap
 
 [Sort Photos to Albums](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Sort%20Photos%20to%20Albums.shortcut) <br>
 Automatically sort any wiener dog photos taken that day into the corresopnding dachshund photo album; best set up as a recurring personal automation to run each night.
+
+[Summarize Podcast Helper Automation]()<br>
+Automatically looks for notifications from the Podcasts app for a specific show, retrieves the URL for the latest episode and triggers the corresponding [Summarize Podcast]() shortcut.
 
 ## Shortcuts
 ### Health & Fitness
@@ -94,8 +97,11 @@ Pull general information about a given App Store app.
 [Character Count](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Character%20Count.shortcut) <br>
 Count the number of characters for the text in the clipboard or in the provided input.
 
-[Summarize Podcast](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Summarize%20Podcast.shortcut) <br>
-Uses AI to summarize the main themes, discussion points, and key takeaways of a podcast based on the provided Apple Podcasts URL.
+[Summarize Podcast (Mobile)](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Summarize%20Podcast.shortcut) <br>
+Uses AI to summarize the main themes, discussion points, and key takeaways of a podcast based on the provided Apple Podcasts URL (displays summary as Quick Look option).
+
+[Summarize Podcast (Desktop)]()<br>
+Uses AI to summarize the main themes, discussion points, and key takeaways of a podcast based on the provided Apple Podcasts URL (saves summary as a markdown file).
 
 [Meeting Attendee Research](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Meeting%20Attendee%20Research.shortcut) <br>
 Uses AI to review today's calendar event, note which meetings have external attendees and research those individuals to create pre-meeting research.
