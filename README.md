@@ -15,7 +15,7 @@ A morning brief that reads out general info for the day including a sports recap
 Automatically sort any wiener dog photos taken that day into the corresopnding dachshund photo album; best set up as a recurring personal automation to run each night.
 
 [Summarize Podcast Helper Automation](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Summarize%20Podcast%20Helper%20Automation.shortcut)<br>
-Automatically looks for notifications from the Podcasts app for a specific show, retrieves the URL for the latest episode and triggers the corresponding [Summarize Podcast (Desktop)]() shortcut.
+Automatically looks for notifications from the Podcasts app for a specific show, retrieves the URL for the latest episode and triggers the corresponding [Summarize Podcast (Desktop)](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Summarize%20Podcast%20(Desktop).shortcut) shortcut.
 
 ## Shortcuts
 ### Health & Fitness
