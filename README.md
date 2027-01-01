@@ -1,5 +1,5 @@
 # Siri Shortcuts
-Siri Shortcuts for iOS, iPadOS, and macOS. Last Updated 12/29/2026.
+Siri Shortcuts for iOS, iPadOS, and macOS. Last Updated 01/01/2027.
 
 ## Automations
 [Action Button Menu](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Action%20Button%20Menu.shortcut) <br>
@@ -9,10 +9,10 @@ Utilizes [Menu Box](https://menubox.app/) to create a menu of frequently used "q
 Checks for any F1 Grand Prix event in the next day and creates an alarm an hour before the race starts (and deletes any previous Grand Prix alarms); best set up as a recurring personal automation to run every Saturday night. Uses [F1 Calendar](https://f1calendar.com/).
 
 [Morning Brief](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Morning%20Brief.shortcut) <br>
-A morning brief that reads out general info for the day including a sports recap and nearby concerts tonight; best set up as a recurring personal automation to run each moring.
+A morning brief that reads out general info for the day including a sports recap and nearby concerts tonight; best set up as a recurring personal automation to run each morning.
 
 [Sort Photos to Albums](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Sort%20Photos%20to%20Albums.shortcut) <br>
-Automatically sort any wiener dog photos taken that day into the corresopnding dachshund photo album; best set up as a recurring personal automation to run each night.
+Automatically sort any wiener dog photos taken that day into the corresponding dachshund photo album; best set up as a recurring personal automation to run each night.
 
 [Summarize Podcast Helper Automation](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Summarize%20Podcast%20Helper%20Automation.shortcut)<br>
 Automatically looks for notifications from the Podcasts app for a specific show, retrieves the URL for the latest episode and triggers the corresponding [Summarize Podcast (Desktop)](https://github.com/calikasten/siri-shortcuts/blob/main/shortcuts/Summarize%20Podcast%20(Desktop).shortcut) shortcut.
